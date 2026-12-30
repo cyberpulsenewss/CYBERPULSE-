@@ -16,6 +16,11 @@ CYBERPULSE is an independent cybersecurity and technology newsletter dedicated t
 ## Our Mission
 
 Our mission is to make complex digital topics easier to understand and help people stay informed, protected, and one step ahead.
+## Subscribe to CYBERPULSE
+
+Get weekly cybersecurity, technology, AI, and digital privacy insights.
+
+[Subscribe to CYBERPULSE](https://cyberpulse.kit.com/cyberpulse)
 
 ## Follow CYBERPULSE
 
